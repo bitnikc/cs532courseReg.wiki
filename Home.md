@@ -1,4 +1,4 @@
-#Welcome to the cs532courseReg wiki!
+#cs532courseReg wiki
 
 ## Getting started
 If you are going to be editing, testing and uploading code to this project you're going to need the following set of tools.
