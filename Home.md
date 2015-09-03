@@ -30,9 +30,9 @@ Now that you have gotten all the tools needed, it's time to get started. This wi
 Step 1, navigate to the folder where you want to work on your computer. Do NOT create a folder for the project (i.e. a folder named 'cs532courseReg') because git will do this. If you want the project folder to be created on your desktop, just navigate there. On Windows, I usually just find the folder, right-click it and choose "Git Bash".
 
 Step 2, in the git console, write the following (without the '$' sign):
-´´´bash
+```bash
 $ git clone https://github.com/fredrikzkl/cs532courseReg.git
-´´´
-This should create a folder on your computer with all the code.
+```
+This should create a folder named 'cs532courseReg' on your computer including all the project code.
 
 Step 3, open the folder in your normal Windows folders or Finder on OS X. I'm not sure about OS X, but if you installed Atom.io, you can simply right-click in the ´cs532courseReg´ folder now and choose "Open with Atom". This way, all the files and folders will be visible in a project tree on the left in Atom.
